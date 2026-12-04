@@ -1,10 +1,4 @@
 {
-  "enabledCssSnippets": [
-    "table"
-  ],
-<<<<<<< HEAD
-=======
   "cssTheme": "Typomagical",
->>>>>>> origin/main
   "showRibbon": true
 }

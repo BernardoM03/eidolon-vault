@@ -4,53 +4,34 @@
     "type": "split",
     "children": [
       {
-        "id": "31fce65fdf57888a",
+        "id": "9ff4e69288d6910f",
         "type": "tabs",
         "children": [
           {
-            "id": "9cf9d4f0fb191962",
+            "id": "46be8875f2de661c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Places/Unnamed Island/Astral Worm.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Astral Worm"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           },
           {
-            "id": "0205d6d0c7887124",
+            "id": "35b1fcb007e1c782",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "conflict-files-obsidian-git.md",
+                "file": "Sessions/BtVotS/BtVotS - Session 17 - Rat. Kill. Cat.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "conflict-files-obsidian-git"
-            }
-          },
-          {
-            "id": "83ed2254deab0842",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sessions/One Shots/Holst's Treasure.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Holst's Treasure"
+              "title": "BtVotS - Session 17 - Rat. Kill. Cat"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -109,7 +90,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 204.80402755737305
   },
   "right": {
     "id": "9e841331a1e7dd32",
@@ -238,16 +219,20 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "0205d6d0c7887124",
+  "active": "9eb3e2d8f2258b81",
   "lastOpenFiles": [
-    "Places/Unnamed Island/Astral Worm.md",
-    "conflict-files-obsidian-git.md",
+    "Quill's Tome of Understanding.md",
     "Sessions/One Shots/Astral Worm.md",
+    "Sessions/BtVotS/BtVotS - Session 15 - A Hope Ignites Flame.md",
+    "Sessions/BtVotS/BtVotS - Session 17 - Rat. Kill. Cat.md",
+    "Sessions/One Shots/Order to the Winter Court.md",
+    "Places/Unnamed Island/Dead Cradle.md",
+    "Creatures - Species/Astral Children.md",
+    "conflict-files-obsidian-git.md",
+    "Places/Unnamed Island/Astral Worm.md",
     "Places/Unnamed Island/Triad.md",
     "Places/Unnamed Island/Great Shroom.md",
-    "Creatures - Species/Astral Children.md",
     "Sessions/One Shots/Holst's Treasure.md",
-    "Places/Unnamed Island/Dead Cradle.md",
     "Universe Notes/Eight Spirits.md",
     "Places/Unnamed Island/Mercurial Lake.md",
     "Places/Unnamed Island/Werebeasts.md",
@@ -265,10 +250,6 @@
     "Places/Unnamed Island/Bronze Age.md",
     "Documents/dokumen.pub_runequest-roleplaying-in-glorantha-4e-cha4028-v102nbsped-9781568825021.pdf",
     "Spirits and Gods/Yellow Eyed Raven.md",
-    "Universe Notes/Homebrew.md",
-    "Places/Unnamed Island/Unnamed Island.md",
-    "Universe Notes/Cosmology.md",
-    "Places/Empire of Wrosk.md",
     "Places/Unnamed Island",
     "Universe Notes",
     "Creatures - Species",
