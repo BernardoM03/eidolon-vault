@@ -1,5 +1,4 @@
 ### Concepts and Ideas
-
 This location will be a standalone setting that follows the rules of [[Identity]].
 
 Identity is a cohesive narrative, pattern, or concept that defines a being. Identity can belong to objects, places, creatures, or ideas. Strong Identity attracts and condenses Magic.
