@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Places/Dead Cradle/Late Bronze Age.md",
+                "file": "Sessions/One Shots/Sea-Master's Wrath.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Late Bronze Age"
+              "title": "Sea-Master's Wrath"
             }
           },
           {
@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Places/Dead Cradle/Astral Worm.md",
+                "file": "Places/Dead Cradle/Ruined City.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Astral Worm"
+              "title": "Ruined City"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -224,14 +223,17 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "cc5446d0aa7e92a4",
+  "active": "77d9c64216bb6e7b",
   "lastOpenFiles": [
+    "Sessions/One Shots/Order to the Winter Court.md",
+    "Sessions/One Shots/Sea-Master's Wrath.md",
+    "Places/Dead Cradle/Ruined City.md",
+    "Places/Dead Cradle/Astral Worm.md",
+    "Places/Dead Cradle/Late Bronze Age.md",
     "Places/Boz'Kumlar Desert.md",
     "Universe Notes/Eight Spirits.md",
-    "Places/Dead Cradle/Ruined City.md",
     "Places/Dead Cradle/Dead Cradle.md",
     "Places/Dead Cradle/Untitled.md",
-    "Places/Dead Cradle/Late Bronze Age.md",
     "Places/Dead Cradle/Untitled 1.md",
     "Places/Dead Cradle/Tarik Bono.md",
     "Sessions/One Shots/A Swift Recovery.md",
@@ -243,15 +245,12 @@
     "Quill's Tome of Understanding.md",
     "Sessions/One Shots/Astral Worm.md",
     "Sessions/BtVotS/BtVotS - Session 15 - A Hope Ignites Flame.md",
-    "Sessions/One Shots/Order to the Winter Court.md",
     "Creatures - Species/Astral Children.md",
-    "Places/Dead Cradle/Astral Worm.md",
     "Places/Dead Cradle/Triad.md",
     "Places/Dead Cradle/Great Shroom.md",
     "Sessions/One Shots/Holst's Treasure.md",
     "Places/Dead Cradle/Mercurial Lake.md",
     "Places/Dead Cradle/Werebeasts.md",
-    "Places/Dead Cradle/Lusitanian Relic Urn.md",
     "eidolon-vault",
     "Documents/RuneQuest - 4E - The Smoking Ruin & Other Stories.pdf",
     "Documents/dokumen.pub_runequest-roleplaying-in-glorantha-4e-cha4028-v102nbsped-9781568825021.pdf",
