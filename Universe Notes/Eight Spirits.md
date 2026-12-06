@@ -32,7 +32,7 @@ The Yellow Eyed Raven is [not yet defined].
 If it loses, the affliction vanishes, leaving those affected with lingering side effects and scars.  
 If it wins, the affliction spreads, allowing all to gaze upon the beautiful sights that the few have beheld.
 
-### The Phoenix.  
+### The Golden Dragon.  
 Represents the School of [Evocation] Magic.  
 Manifests from the [Heart] of the Progenitor.  
 Worshipped by the Sun Elves and Azer.  
