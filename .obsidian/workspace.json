@@ -4,31 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "9ff4e69288d6910f",
+        "id": "103fd01a707e8bf9",
         "type": "tabs",
         "children": [
           {
-            "id": "46be8875f2de661c",
+            "id": "77d9c64216bb6e7b",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "35b1fcb007e1c782",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sessions/BtVotS/BtVotS - Session 17 - Rat. Kill. Cat.md",
-                "mode": "source",
-                "source": false
-              },
               "icon": "lucide-file",
-              "title": "BtVotS - Session 17 - Rat. Kill. Cat"
+              "title": "New tab"
             }
           }
         ]
@@ -219,12 +205,12 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "9eb3e2d8f2258b81",
+  "active": "77d9c64216bb6e7b",
   "lastOpenFiles": [
+    "Sessions/BtVotS/BtVotS - Session 17 - Rat. Kill. Cat.md",
     "Quill's Tome of Understanding.md",
     "Sessions/One Shots/Astral Worm.md",
     "Sessions/BtVotS/BtVotS - Session 15 - A Hope Ignites Flame.md",
-    "Sessions/BtVotS/BtVotS - Session 17 - Rat. Kill. Cat.md",
     "Sessions/One Shots/Order to the Winter Court.md",
     "Places/Unnamed Island/Dead Cradle.md",
     "Creatures - Species/Astral Children.md",
