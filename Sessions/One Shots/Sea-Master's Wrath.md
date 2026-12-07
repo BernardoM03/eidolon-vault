@@ -28,9 +28,9 @@ You may choose any Class & Subclass.
 ## Background
 `Captain Adonhes` is a decorated explorer. His expeditions were known to bring some of the most prosperous rewards to the City of Dhames. But recently, known to only few, the Captain drew the ire of the `Sea-Master`. He was warned: `Shall you return to these waters, you will drown into the salt Betrayer-kin`.
 
-But another opportunity showed itself, bigger than any previous. It clawed at `Captain Adonhes` from day to night, a man who knew wealth and hunger. He decided: he tricked the `Sea-Master` once, he could do it once more. 
+But another opportunity showed itself, bigger than any previous. It clawed at `Captain Adonhes` from day to night, a man who knew wealth and hunger. He decided: he had tricked the `Sea-Master` once, he could do it once more. 
 
-The `Seer of Dhames` was keeping track of `Captain Adonhes` and the expedition via divination, and yesterday, the divination shared Great Woe. Out of options of military might, the City was forced to rely on mercenaries. This led them to hire the PCs, who are... not the ideal option, but they must take action immediately.
+The `Seer of Dhames` was keeping track of `Captain Adonhes` and the expedition via divination, and yesterday, the divination shared Great Woe. Out of options regarding their own military, the City was forced to rely on mercenaries. This led them to hire the PCs, who are... not the ideal option but the needed one.
 ## Introduction - Open Sea Faring
 
 ## Investigation
