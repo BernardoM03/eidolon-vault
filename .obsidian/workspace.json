@@ -4,53 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "51c621fd9609533a",
+        "id": "cc52f13515468738",
         "type": "tabs",
         "children": [
           {
-            "id": "b98d7a0429215ea0",
+            "id": "6f5aacbf0773b3ff",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sessions/One Shots/A Swift Recovery.md",
+                "file": "Sessions/One Shots/Sea-Master's Wrath.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "A Swift Recovery"
-            }
-          },
-          {
-            "id": "84649471a67cec1c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Creatures - Species/Astral Children.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Astral Children"
-            }
-          },
-          {
-            "id": "4dec2a5decfd5d1d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Places/Unnamed Island/Astral Worm.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Astral Worm"
+              "title": "Sea-Master's Wrath"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -228,35 +199,36 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d499daef05d296ff",
+  "active": "6f5aacbf0773b3ff",
   "lastOpenFiles": [
+    "Places/Dead Cradle/Untitled.md",
+    "Sessions/One Shots/Sea-Master's Wrath.md",
+    "Creatures - Species/Astral Children.md",
+    "conflict-files-obsidian-git.md",
+    "Places/Unnamed Island/Astral Worm.md",
+    "Places/Dead Cradle/Werebeasts.md",
+    "Places/Dead Cradle/Triad.md",
+    "Places/Dead Cradle/Ruined City.md",
+    "Places/Dead Cradle/Tarik Bono.md",
+    "Places/Dead Cradle/Lusitanian Relic Urn.md",
+    "Places/Dead Cradle/Mercurial Lake.md",
+    "Places/Dead Cradle/Late Bronze Age.md",
+    "Places/Dead Cradle/Kuo Toa of Legsilloop.md",
+    "Places/Dead Cradle/Iberianism.md",
+    "Places/Dead Cradle/Dead Cradle.md",
+    "Places/Dead Cradle/Great Shroom.md",
+    "Places/Dead Cradle/Astral Worm.md",
+    "Places/Dead Cradle",
     "Roadmap.md",
     "Quill's Tome of Understanding.md",
-    "Places/Unnamed Island/Astral Worm.md",
-    "conflict-files-obsidian-git.md",
     "Sessions/One Shots/A Swift Recovery.md",
-    "Creatures - Species/Astral Children.md",
     "Universe Notes/Eight Spirits.md",
     "Places/Unnamed Island/Dead Cradle.md",
     "Sessions/One Shots/Dead Cradle One Shot.md",
     "Places/Unnamed Island/Great Shroom.md",
     "eidolon-vault/Identity.md",
     "Places/Unnamed Island/Triad.md",
-    "Places/Unnamed Island/Kuo Toa of Legsilloop.md",
-    "Places/Unnamed Island/Mercurial Lake.md",
-    "Spirits and Gods/Yellow Eyed Raven.md",
-    "Places/Unnamed Island/Lusitanian Relic Urn.md",
-    "Places/Unnamed Island/Werebeasts.md",
-    "Sessions/Campaign Ideas.md",
-    "Places/Unnamed Island/Bronze Age.md",
-    "Universe Notes/Mercurial Magic.md",
-    "Places/Unnamed Island/Yellow Eyed Raven.md",
-    "Sessions/One Shots/Untitled Rostran Balatan War One Shot.md",
-    "Sessions/One Shots/Order to the Winter Court.md",
     "Places/Unnamed Island",
-    "Places/City of Catameria/Tesser Yard.md",
-    "Places/City of Catameria/Manse de Mortem.md",
-    "Places/City of Catameria/Catameria.md",
     "Universe Notes",
     "Creatures - Species",
     "Sessions/BtVotS/BtVotS - Session Lists.base",
@@ -265,7 +237,6 @@
     "Sessions/One Shots",
     "Plots and Quests/List of Quests.base",
     "Artifacts/Basic Magic Items",
-    "Sessions/Session Lists.base",
     "images/Map images/Pasted image 20260228215455.png",
     "Pasted image 20260226125844.png",
     "eidolon-vault/images/Statblock imgs/Renk the Sorry.png",

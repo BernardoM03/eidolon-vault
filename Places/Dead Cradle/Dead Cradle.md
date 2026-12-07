@@ -10,9 +10,33 @@ A central theme is the relationship between mortals and the gods.
 - Mortal sacrifice is a key to a god's power, but impossible to inspire in followers without sacrifice from the god themselves. Whichever faction works best in tandem with the most important followers will achieve the greatest prize
 - Adventurers should all follow a "God", enrolling themselves into what is known as Orders. These are like Cults in RuneQuest. This order cult can teach specific magic called [[Mercurial Magic]] to its members. In exchange, the member supports the cult with sacrifices, worship, and loyalty.
 
-BRONZE AGE: No iron tools, no book binding, 
-Ancient River City from the past
+### Early Iron Age
+BRONZE AGE: No book binding, 
 
+[[Ruined City]] from the past;
+- This city-state has ancient technology. They attempted to control and exploit the powers of sprits and gods by containing them. For a long time, this worked, but also spelled their doom.
+
+New factions under the [[Eight Spirits]] are only 100–200 years old. They are living inside the carcass of an advanced civilization while building their own identity from scratch.
+- Most won't have information about metallurgy (except the [[Golden Dragon]]), but they will know how to maintain 
+1. Scavenging vs. Understanding Bronze Age Tech
+
+- **Cargo-Cult Maintenance:** A 150-year-old society created by captive gods won't have centuries of scholarly metallurgy behind it. They will know how to **maintain, sharpen, and re-haft** ancient bronze weapons, armor, and tools, or melt down broken pieces to cast simple shapes, without knowing how to recreate the Ruined Kingdom’s legendary high-grade alloys or magical enchantments.
+- **Repurposing Monumental Ruins:** Massive Bronze Age aqueducts, stone fortresses, and palace foundations become the shells of their settlements. One faction might live in the flooded cisterns of a ruined palace; another might turn a collapsed copper smelter into a fortified temple.
+- **Divine Imprints on Craft:** Each faction’s divine creator will bias how they use old tech. Children of a forge- or earth-god might instinctively figure out how to extract remaining ore from collapsed shafts, while children of a sky- or beast-god might strip bronze plating off ruined temples to make scale armor or spearheads, ignoring the complex machinery underneath.
+
+2. Why and How They Develop Ironworking
+
+In the real world, societies turned to iron when tin ran out. On an isolated island, **ironworking emerges because the Ruined Kingdom’s mines are collapsed, flooded, or cursed, and the storm cuts off all tin imports.**
+
+- **Crude, Brutal Early Iron:** Early Iron Age iron wasn't automatically better than good bronze—it was softer until smiths learned carburizing (making steel) and quenching. For these young factions, **ancient bronze is the elite, heirloom material** (sharp, corrosion-resistant, and often lightly magical), while **new iron is the gritty, everyday workhorse** forged from abundant local bog iron or surface rocks.
+- **Two Paths to Iron Discovery:**
+    - **Divine Whispering:** An imprisoned god—eager for its mortal children to arm themselves and break its chains, or defend its territory—gives its priests the secret of bloomery furnaces.
+        
+    - **Trial by Ruin:** While trying to smelt scrap in the superheated, half-ruined furnaces of the old kingdom, smiths accidentally smelt iron ore and realize they don't need tin anymore.
+- **A Split Material Culture:** You get a striking visual contrast across the island: warlords and champions wielding gleaming, centuries-old **orichalcum/magical bronze** pulled from vaults, leading levies armed with **rough, dark, hammered iron** spears and axes.
+
+**What domains or natures** the imprisoned gods represent
+**How the factions view the Ruined Kingdom** (do they hate the humans who imprisoned their creators, or do they revere the ruins?)
 ### Gods
 The number Eight will have great significance:
 [[Eight Spirits]], Eight Schools of Magic
@@ -26,7 +50,7 @@ The number Eight will have great significance:
 	- From their original home, the [[Settlers]] were driven to this island's coasts, bringing only their families and a [[Lusitanian Relic Urn]].
 - The [[Yellow Eyed Raven]] is of Enchantment, worshipped by those afflicted (generally Ogres)
 	- Strange beasts afflicted by the [[Yellow Eyed Raven]] wander the island, particularly ravens and ogres. 
-- The [[Phoenix]] is of Evocation, worshipped by the Sun Elves and Azer
+- The [[Golden Dragon]] is of Evocation, worshipped by the Sun Elves and Azer
 - The [[Spirit of the Night]] is of Illusion, worshipped by the [[Werebeasts]]
 	- Kind-hearted, Forgiving, Peaceful, Selfless?
 	- The Werebeasts struggle with the common inner-conflict of Werewolves
