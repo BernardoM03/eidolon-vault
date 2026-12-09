@@ -31,7 +31,17 @@ You may choose any Class & Subclass.
 But another opportunity showed itself, bigger than any previous. It clawed at `Captain Adonhes` from day to night, a man who knew wealth and hunger. He decided: he had tricked the `Sea-Master` once, he could do it once more. 
 
 The `Seer of Dhames` was keeping track of `Captain Adonhes` and the expedition via divination, and yesterday, the divination shared Great Woe. Out of options regarding their own military, the City was forced to rely on mercenaries. This led them to hire the PCs, who are... not the ideal option but the needed one.
-## Introduction - Open Sea Faring
+
+Possible Structure:
+- Introduction of party upon the ship, with a chance for everyone to introduce their characters fighting. The enemies appear to be drowned and resurrected members of `Adonhes`'s crew.
+- The crew is seemingly possessed by some greater force. They still have knowledge, but are possessed by a violent wrath. Any knowledge gained about what happened must be implicit.
+- Upon one of the drowned crew, a woman known by `The Triton` drops a small pouch filled with folded paper in the shape of birds. This magical item can be released and point in the direction of Captain`Adonhes`.
+- The party gets deep into the sea now in the midst of thick fog, heavy rain and heavier crashing waves. In the distance, they see the glow blue light followed by the snap of lightning and crash of thunder.
+- `Adonhes` is protecting his loot
+## Introduction - Drowned Crew
+3x - Swords (1hp)
+2x - Clubs (1hp)
+1x - Elite
 
 ## Investigation
 You are now within 500 feet of the derelict, close enough to make out its major external features.  Its masts have been shorn off, but the upper deck appears clear of debris, as if whatever hit the ship was strong enough to carry off the masts, sails, and rigging
