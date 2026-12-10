@@ -125,9 +125,15 @@ This page includes all the settings that a `GM` needs to customize and setup a c
 Rendered onto the Settings are `3` main pages: `General`, `Rules`, and `Content`.
 ##### General
 1. `<CampaignNameSettings />`
+	1. This uses a `<Form />` element that uses `React Router`'s `fetcher`. It uses `campaignSettingsName Action` to patch the campaign element in the database with the modified name.
 2. `<CampaignCampaignDescriptionSettings />`
+	1. This also uses a `<Form />` element that uses a `fetcher`. It uses `campaignSettingsDescriptionAction` to patch the campaign element in the database with the modified description. 
+	2. This element uses a `<Markdown />` element that renders the description in Markdown.
 3. `<CampaignMemberSettings />`
+	1. This maps each `user` linked to this campaign (both `GM` and `player`). Players can be 
 4. `<CampaignInviteSettings />`
+	1. This allows a `GM` to create `Invite` links. These links will link players to `<Join />` page to create or sign into an account that will be linked to the campaign.
+	2. This element displays all `Invite` links that are currently active
 ##### Rules
 1. `<RulesSettings />`
 	1. Campaign rules are read in from type `CampaignRules`, which reads from `Rules`, which is generated from `campaign-settings.schema.json`.  This includes multiple `<Toggle />` and `<ChoiceRow />` elements linked to each rule in `CampaignRules`. Changing 
