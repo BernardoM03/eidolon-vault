@@ -130,8 +130,15 @@ Rendered onto the Settings are `3` main pages: `General`, `Rules`, and `Content`
 4. `<CampaignInviteSettings />`
 ##### Rules
 1. `<RulesSettings />`
-2. `<AdvancedRulesSettings />`
-3. `<CampaignQuestionsSettings />`
+	1. Campaign rules are read in from type `CampaignRules`, which reads from `Rules`, which is generated from `campaign-settings.schema.json`.  This includes multiple `<Toggle />` and `<ChoiceRow />` elements linked to each rule in `CampaignRules`. Changing 
+2. `<CampaignQuestionsSettings />`
+	1. Custom questions that will be displayed in the character creation process can be created here. Questions are stored in `draft`, a list variable that contains `UUID``id`, `STRING` `prompt`, and a `BOOLEAN` `required`.
+	2. When in edit mode, questions are rendered as `<QuestionRow />` elements and you can add new questions. Clicking the button `Add Question` will create a new element into `draft` and create a new editable `<QuestionRow />` field. You can edit the `prompt`, check true or false for `required`, and rearrange the order of the questions. You can also delete the questions
+	3. When you click `Save`, the draft will be sent to `campaignSettingsQuestionsAction` and send a patch request to update campaign custom questions in the DB.
 ##### Content
 
 
+
+## Backend Server
+
+`RuntimeError: quill/data/quill.db is at schema... Pre-release databases from before the schema was squashed must be deleted and recreated.`: Delete `data/quill.db` , `data/quill.db-wal`, and `data/quill.db-shm` to reset SQLite DB. This will reset all prior data
