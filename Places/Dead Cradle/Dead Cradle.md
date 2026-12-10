@@ -10,6 +10,8 @@ A central theme is the relationship between mortals and the gods.
 - Mortal sacrifice is a key to a god's power, but impossible to inspire in followers without sacrifice from the god themselves. Whichever faction works best in tandem with the most important followers will achieve the greatest prize
 - Adventurers should all follow a "God", enrolling themselves into what is known as Orders. These are like Cults in RuneQuest. This order cult can teach specific magic called [[Mercurial Magic]] to its members. In exchange, the member supports the cult with sacrifices, worship, and loyalty.
 
+dungeons/characters:
+A Iberian wizard hunted by a dark spirit they unleashed from the Amber Gems. The wizard still lives, old, maddened, and surrounded by abjurations in fear of the Spirit returning.
 ### Early Iron Age
 BRONZE AGE: No book binding, 
 
