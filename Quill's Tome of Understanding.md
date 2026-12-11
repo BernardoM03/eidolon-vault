@@ -142,6 +142,8 @@ Rendered onto the Settings are `3` main pages: `General`, `Rules`, and `Content`
 	2. When in edit mode, questions are rendered as `<QuestionRow />` elements and you can add new questions. Clicking the button `Add Question` will create a new element into `draft` and create a new editable `<QuestionRow />` field. You can edit the `prompt`, check true or false for `required`, and rearrange the order of the questions. You can also delete the questions
 	3. When you click `Save`, the draft will be sent to `campaignSettingsQuestionsAction` and send a patch request to update campaign custom questions in the DB.
 ##### Content
+1. `<CollectionSettings />`
+	1. 
 
 
 

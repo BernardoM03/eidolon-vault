@@ -20,8 +20,19 @@
               "icon": "lucide-file",
               "title": "Quill's Tome of Understanding"
             }
+          },
+          {
+            "id": "618ab46819c4ff15",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -199,10 +210,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6f5aacbf0773b3ff",
+  "active": "618ab46819c4ff15",
   "lastOpenFiles": [
-    "conflict-files-obsidian-git.md",
     "Quill's Tome of Understanding.md",
+    "conflict-files-obsidian-git.md",
     "Sessions/One Shots/Sea-Master's Wrath.md",
     "Places/Dead Cradle/Untitled.md",
     "Creatures - Species/Astral Children.md",
