@@ -3,6 +3,8 @@ This location will be a standalone setting that follows the rules of [[Identity]
 
 Identity is a cohesive narrative, pattern, or concept that defines a being. Identity can belong to objects, places, creatures, or ideas. Strong Identity attracts and condenses Magic.
 
+Great deeds come with gratitude. If a party does something big, they should have the opportunity to celebrate. Villages will ask for tales, sing songs in their name, etc...
+
 One season passes each time the adventurers have an adventure
 
 A central theme is the relationship between mortals and the gods.
@@ -12,6 +14,8 @@ A central theme is the relationship between mortals and the gods.
 
 dungeons/characters:
 A Iberian wizard hunted by a dark spirit they unleashed from the Amber Gems. The wizard still lives, old, maddened, and surrounded by abjurations in fear of the Spirit returning.
+Villages are troubled by monsters/magical beasts. It is a looming threat to the village, occasional in attacks, but the village has no way to deal with the threat, and can do very little to protect themselves from it. 
+A Great Dragon, guileful in his words. He offers to help the party. Heavy inspiration from the Dragon of Pendor in Wizard of Earthsea. A cat often likes to play with mice.
 ### Early Iron Age
 BRONZE AGE: No book binding, 
 
