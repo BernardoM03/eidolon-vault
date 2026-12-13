@@ -142,9 +142,43 @@ Rendered onto the Settings are `3` main pages: `General`, `Rules`, and `Content`
 	2. When in edit mode, questions are rendered as `<QuestionRow />` elements and you can add new questions. Clicking the button `Add Question` will create a new element into `draft` and create a new editable `<QuestionRow />` field. You can edit the `prompt`, check true or false for `required`, and rearrange the order of the questions. You can also delete the questions
 	3. When you click `Save`, the draft will be sent to `campaignSettingsQuestionsAction` and send a patch request to update campaign custom questions in the DB.
 ##### Content
+1. `<ToggleSection />`
+	1. In `edit` mode, each `option` is mapped to a `<Toggle />` in a `<ToggleGrid />`. `options` toggled are are `selected`, and `options` that are `selected` are displayed as `allowedOptions` in `view` mode.
+2. `<PackSettings />`
+	1. Allows GMs to enable or disable entire content packs (such as SRD 5.2 or custom homebrew packs) at once.
+		1. Calls `usePackManifests()` to load installed pack manifests from `/api/packs` and maps them to `options`
+		2. Converts the campaign's `disabledPacks` list into `enabledIds` and renders each pack with `<ToggleSection />`.  `enabledIds` gets converted back to `disabledPacks` and saved to database in `handlePacksChange`.
+3. `<CollectionSettings />`: This element is used for content like `Species`, `Backgrounds`, and `Proficiencies` that do not need special sorting or displaying. 
+	1. The variable `options` calls `useCollection()` on the specific section to render, loading in the collection from public files `/packs/collections/<collection>`. 
+4. `<ClassSettings />
+	1. Calls `useCollection()` to read in `classes` and `subclasses` from collections in public files `/packs/collections/<collection>`. 
+	2. In `view`, `classes` are rendered as the main elements with `subclasses` rendered as `span`. 
+	3. In `edit`,  `classes` are mapped to toggle elements. Beneath each `class`, the respective `subclasses` are listed below as toggle elements. This is saved to the database in `handleAllowedChange`
+		1. Toggling a `class` disables it and hides the `subclass` elements, unless there are no `classes` remaining  (There must be one class enabled). This will trigger an error message and enable the last toggled `class`.
+		2. Toggling a `subclass` disables it only, unless there are no `subclasses` remaining (Each allowed `class` needs at least one). This will trigger an error message and enable the last toggled `subclass`.
+5. `<GroupedSettings />`
+	1. Calls `usePackManifests` to read in all pack `manifests` in public files `/packs/`. These `manifests` are filtered by those enabled in `PackSettings`.
+	2. Only elements in `allowed` display in `view`, but all are displayed in `edit`.
+6. `<SpellSettings />`
+	1. Calls `useCollection()` to read in `spells` and `classes` from collections in public files `/packs/collections/<collection>`. 
+	2. `spell` are rendered  in a `<GroupedSettings />` element and sorted in category by level (`Cantrip` -> `Level 9`), and can be filtered by `class`.
+7. `<EquipmentSettings />`
+	1. Calls `useCollection()` to read in `equipment` from collections in public files `/packs/collections/<collection>`. 
+	2. `equipment` is rendered in `<GroupedSettings />` element and sorted by item type (`Weapon`, `Armor`, `Ammunition`, etc...).
+8. `<MagicItemSettings />`
+	1. Calls `useCollection()` to read in `magic-items` from collections in public files `/packs/collections/<collection>`. 
+	2. `magic-items` are rendered in `<GroupedSettings />` element and sorted by item type (`Weapon`, `Armor`, `Ammunition`, etc...), and can be filtered by item category
 
 
 
 ## Backend Server
 
 `RuntimeError: quill/data/quill.db is at schema... Pre-release databases from before the schema was squashed must be deleted and recreated.`: Delete `data/quill.db` , `data/quill.db-wal`, and `data/quill.db-shm` to reset SQLite DB. This will reset all prior data
+
+## Pack Content Caching
+Elements in `<CollectionSettings />` can end up getting quite large. Believe me, there are LOTS of character creation options. To help mitigate that, Quill has a way to load pack content to the user efficiently.
+1. `campaign_disabled_packs` and `campaign_content_overrides` are two tables in the database used to determine character creation settings
+	1. `campaign_disabled_packs` can be used to disable entire packs
+	2. `campaign_content_overrides` can be used to enable/disable individual entries outside their packs. 
+2. When `manifests` or `collections` must be loaded for the page, content packs are scanned file by file. `collections` compile all content packs of a specific `collection` (i.e.: `spells`) into an all-encompassing dictionary.
+3. 
