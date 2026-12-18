@@ -35,17 +35,34 @@ The `Seer of Dhames` was keeping track of `Captain Adonhes` and the expedition v
 Possible Structure:
 - Introduction of party upon the ship, with a chance for everyone to introduce their characters fighting. The enemies appear to be drowned and resurrected members of `Adonhes`'s crew.
 - The crew is seemingly possessed by some greater force. They still have knowledge, but are possessed by a violent wrath. Any knowledge gained about what happened must be implicit.
-- Upon one of the drowned crew, a woman known by `The Triton` drops a small pouch filled with folded paper in the shape of birds. This magical item can be released and point in the direction of Captain`Adonhes`.
+- Upon one of the drowned crew, a woman known by `The Triton` drops a small pouch filled with figures in the shape of birds. This magical item can be released and point in the direction of Captain`Adonhes`.
 - The party gets deep into the sea now in the midst of thick fog, heavy rain and heavier crashing waves. In the distance, they see the glow blue light followed by the snap of lightning and crash of thunder.
 - `Adonhes` is protecting his loot
 ## Introduction - Drowned Crew
+Hazy grey clouds drift around, but most would look out and tell you that the sky is clear and blue. The winds of the Southern Sea have died down and your ship continues to row further into the waters, thanks to a handy enchantment upon your oars. Going in the direction that the Seer of Dhames pointed you towards, after a day's travel, you come across an assortment of floating drift.`
+- An empty rowboat and a set of oars. Stowed aboard, is a Common [[Scribes Tablet]] holding the [[Letter from the Quartermaster]] written upon it.
+- A body, who will trigger combat upon inspection
+	- Upon winning the encounter, a Pigeon's Compass is dropped: This magical item can be released and point in the direction of Captain`Adonhes`, upon completion of the Pigeon's Puzzle.
+
 3x - Swords (1hp)
 2x - Clubs (1hp)
 1x - Elite
 
-## Investigation
-You are now within 500 feet of the derelict, close enough to make out its major external features.  Its masts have been shorn off, but the upper deck appears clear of debris, as if whatever hit the ship was strong enough to carry off the masts, sails, and rigging
+## Pigeon's Puzzle
+This item is a small auburn clay bowl. Inlaid in the center, also molded by clay, is a bird of sorts. A pigeon.
+- A DC 15 Arcana check will note this as a Pigeon's Compass, a minor sentient magic items that can point in the direction of something specific it is tied to.
 
-Any character who has the sailor background or proficiency with water vehicles notes that the ship has suffered heavy damage consistent with the effect of a typhoon or tidal wave.
+Upon inspection, the pigeon moves, swatting your hand away from it and admonishing (in words), the party's handsiness. The pigeon's name is Clay.
+- Yeah my name is Clay, for I'm made of clay. You should remember it and go by dumbass.
 
-The deck is marred in places by bloodstains, noticeable to someone who makes a successful DC 15 Wisdom (Perception) check. A successful DC 10 Wisdom (Medicine) check thereafter reveals that the stains are about three days old.
+Clay needs to be convinced to take the party to Captain Adonhes, as he is initially reluctant. Upon sufficient threatening or bartering Clay agrees, but still needs something to point in the direction.
+- DC 10 Persuasion alongside a good deal, DC 15 with a mid one
+- DC 15 Intimidation
+
+What Clay needs: 
+- Initially has a been of brain fog and quits, but immediately remembers something
+- `Well I need some key word from you. And I am designed not to remember or tell you if I could, so you gotta find that on your own.`
+- The key word is: `Hiram`
+- If the party is struggling, offer the information that names hold heavy power in the domains of magic. When `Adonhes` does not work, say that many people of renown hide true names behind titles: `Adonhes` is can be translated as `Adon's Heir`, `Adon` being a popular god in these seas.
+## Sea-Master's Storm
+
